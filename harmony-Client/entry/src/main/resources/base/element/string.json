@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "calendar_permission_reason",
+      "value": "用于在确认参加会议后将会议日程自动写入系统日历，并提供提醒服务。"
+    },
+    {
+      "name": "microphone_permission_reason",
+      "value": "用于通过小艺语音输入用户需求（语音转文字）。"
+    }
+  ]
+}
